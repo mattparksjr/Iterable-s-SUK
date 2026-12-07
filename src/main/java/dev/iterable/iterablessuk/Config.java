@@ -10,6 +10,7 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 
 import java.util.List;
 import java.util.Set;
+import java.util.function.Supplier;
 import java.util.stream.Collectors;
 
 @EventBusSubscriber(modid = IterableSUK.MODID)
